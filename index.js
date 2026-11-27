@@ -28,14 +28,7 @@ const posts = [
     }
 ]
 
-<<<<<<< HEAD
-
 const postRender = document.getElementById("posts")
-const likeBtn = document.getElementById("like-btn")
-
-=======
-const postRender = document.getElementById("posts")
->>>>>>> a4adc15bae38eac6e2aaa067ba97b4e2f9691009
 
 let innerHTMLText = ""
 
@@ -43,16 +36,22 @@ for (let i=0; i<posts.length; i++) {
     innerHTMLText += `
     <section>
         <div class="acc-post-mod">
-            <img class="acc-icon" src="${posts[i].avatar}">
-            <p class="acc-name"><span class="bold-text">${posts[i].name}</span><br class="small-text">${posts[i].location}</br></p>
+            <img class="acc-icon" src="${posts[i].avatar}" alt="image of ${posts[i].name} (oldagram user) that posted the post">
+            <p class="acc-name"><span class="bold-text">${posts[i].name}</span><br><span class="small-text">${posts[i].location}</span></p>
         </div>
 
-        <img class="img-post" src="${posts[i].post}">
+        <img class="img-post" src="${posts[i].post}" alt="a post from ${posts[i].name} (oldagram user)">
 
         <div class="info-post-mod"> 
-            <img class="interaction-icon" src="images/icon-heart.png">
-            <img class="interaction-icon" src="images/icon-comment.png">
-            <img class="interaction-icon" src="images/icon-dm.png">
+            <button class="icon-btn" aria-label="like">
+                <img class="interaction-icon" src="images/icon-heart.png" alt="like-img as button">
+            </button>
+            <button class="icon-btn" aria-label="comment">
+                <img class="interaction-icon" src="images/icon-comment.png" alt="comment-img as button"> 
+            </button>
+            <button class="icon-btn" aria-label="dm">
+                <img class="interaction-icon" src="images/icon-dm.png" alt="dm-img as button">
+            </button>
             <p class="likes"><span class="bold-text">${posts[i].likes} likes</span></p>
             <p class="comment"><span class="bold-text">${posts[i].username}</span> ${posts[i].comment}</p>
         </div>
