@@ -1,0 +1,114 @@
+html, body {
+    margin: 0;
+    padding: 0;
+
+
+    border: 1px solid darkcyan;
+    border-radius: 10px;
+    font-family: "Source Sans 3", sans-serif;
+    font-size: 12px;
+}
+
+/* layout */
+header{
+    padding: 10px 7px 15px 5px;
+    border-bottom: 2px solid #C6C6C6;
+    margin: 0px;
+}
+
+p{
+    margin:0;
+    /* border: 1px solid black; */
+}
+
+.oldagram-logo{
+    height: 50px;
+    width: 127px;
+}
+
+.main-container{
+    width: 375px;
+    margin: auto;
+}
+
+.container-header{
+    margin: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.personal-icon{
+    margin-right: 5px;
+}
+
+.acc-icon{
+    width: 34px;
+    height: 34px;
+    border-radius: 50px;
+}
+
+.acc-name{
+    margin-left: 5px;
+    line-height: 12px;
+}
+
+.acc-post-mod,
+.info-post-mod{
+    padding: 10px 0 10px 7px;
+}
+
+.acc-post-mod{
+    display: flex;
+    align-items: center;
+}
+
+.loved-wrapper{
+    position: relative;
+    display: inline-block;
+    margin:0;
+}
+
+.img-post{
+    display: block;
+    width: 100%;
+    margin: 0;
+}
+
+.loved-icon{
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: 100px;
+    height: 100px;
+    top:50%;
+    left: 50%;
+}
+
+.likes{
+    margin-bottom: 5px;
+}
+
+.comment{
+    /* border: 1px solid black; */
+    margin: 0 0 20px 0;
+}
+
+.interaction-icon{
+    height: 23px;
+    width: 23px;
+    padding-right: 7px;
+    margin: 0;
+}
+
+.interaction-icon:hover{
+    opacity: 50%;
+}
+
+/* typography */
+.bold-text{
+    font-weight: 700;
+}
+
+.small-text{
+    font-size: 12px;
+}
